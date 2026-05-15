@@ -1,0 +1,107 @@
+{
+  "trunk": {
+    "name": "縱貫線",
+    "kind": "main",
+    "axisId": "west",
+    "order": 1,
+    "Code": "1A"
+  },
+  "taichung": {
+    "name": "臺中線",
+    "kind": "main",
+    "axisId": "west",
+    "order": 2,
+    "Code": "1D"
+  },
+  "pingtung": {
+    "name": "屏東線",
+    "kind": "main",
+    "axisId": "west",
+    "order": 3,
+    "Code": "1G"
+  },
+  "yilan": {
+    "name": "宜蘭線",
+    "kind": "main",
+    "axisId": "east",
+    "order": 4,
+    "Code": "1I"
+  },
+  "beihui": {
+    "name": "北迴線",
+    "kind": "main",
+    "axisId": "east",
+    "order": 5,
+    "Code": "1L"
+  },
+  "taitung": {
+    "name": "臺東線",
+    "kind": "main",
+    "axisId": "east",
+    "order": 6,
+    "Code": "1N"
+  },
+  "nanhui": {
+    "name": "南迴線",
+    "kind": "main",
+    "axisId": "east",
+    "order": 7,
+    "Code": "SL"
+  },
+  "neiwan": {
+    "name": "內灣線",
+    "kind": "branch",
+    "axisId": "west",
+    "order": 101,
+    "Code": "NW"
+  },
+  "pingxi": {
+    "name": "平溪線",
+    "kind": "branch",
+    "axisId": "west",
+    "order": 102,
+    "Code": "PX"
+  },
+  "shalun": {
+    "name": "沙崙線",
+    "kind": "branch",
+    "axisId": "west",
+    "order": 103,
+    "Code": "SH"
+  },
+  "shenAo": {
+    "name": "深奧線",
+    "kind": "branch",
+    "axisId": "west",
+    "order": 104,
+    "Code": "SA"
+  },
+  "jiji": {
+    "name": "集集線",
+    "kind": "branch",
+    "axisId": "west",
+    "order": 105,
+    "Code": "JJ"
+  },
+  "westTrunk": {
+    "name": "西部幹線",
+    "kind": "main",
+    "axisId": "west",
+    "order": 0,
+    "Code": "WL"
+  },
+  "eastTrunk": {
+    "name": "東部幹線",
+    "kind": "main",
+    "axisId": "east",
+    "order": 8,
+    "Code": "EL"
+  },
+  "liujia": {
+    "name": "六家線",
+    "kind": "branch",
+    "axisId": "west",
+    "order": 106,
+    "Code": "LJ"
+  }
+}

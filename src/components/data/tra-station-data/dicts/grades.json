@@ -1,0 +1,32 @@
+{
+  "special": {
+    "name": "特等站",
+    "order": 1,
+    "Code": "L0"
+  },
+  "a": {
+    "name": "一等站",
+    "order": 2,
+    "Code": "L1"
+  },
+  "b": {
+    "name": "二等站",
+    "order": 3,
+    "Code": "L2"
+  },
+  "c": {
+    "name": "三等站",
+    "order": 4,
+    "Code": "L3"
+  },
+  "u": {
+    "name": "簡易站",
+    "order": 5,
+    "Code": "L4"
+  },  
+  "e": {
+    "name": "招呼站",
+    "order": 6,
+    "Code": "L5"
+  }
+}

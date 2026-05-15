@@ -1,0 +1,18 @@
+{
+  "north": {
+    "name": "北區",
+    "order": 1
+  },
+  "central": {
+    "name": "中區",
+    "order": 2
+  },
+  "south": {
+    "name": "南區",
+    "order": 3
+  },
+  "east": {
+    "name": "東區",
+    "order": 4
+  }
+}

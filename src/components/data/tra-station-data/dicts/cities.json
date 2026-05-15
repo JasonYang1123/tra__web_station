@@ -1,0 +1,117 @@
+{
+  "keelung": {
+    "name": "基隆市",
+    "order": 1,
+    "Code": "10017"
+  },
+  "taipei": {
+    "name": "臺北市",
+    "order": 2,
+    "Code": "63000"
+  },
+  "newtaipei": {
+    "name": "新北市",
+    "order": 3,
+    "Code": "65000"
+  },
+  "taoyuan": {
+    "name": "桃園市",
+    "order": 4,
+    "Code": "10003"
+  },
+  "hsinchu-county": {
+    "name": "新竹縣",
+    "order": 5,
+    "Code": "10004"
+  },
+  "hsinchu-city": {
+    "name": "新竹市",
+    "order": 6,
+    "Code": "10018"
+  },
+  "miaoli": {
+    "name": "苗栗縣",
+    "order": 7,
+    "Code": "10005"
+  },
+  "taichung": {
+    "name": "臺中市",
+    "order": 8,
+    "Code": "66000"
+  },
+  "changhua": {
+    "name": "彰化縣",
+    "order": 9,
+    "Code": "10007"
+  },
+  "nantou": {
+    "name": "南投縣",
+    "order": 10,
+    "Code": "10008"
+  },
+  "yunlin": {
+    "name": "雲林縣",
+    "order": 11,
+    "Code": "10009"
+  },
+  "chiayi-county": {
+    "name": "嘉義縣",
+    "order": 12,
+    "Code": "10010"
+  },
+  "chiayi-city": {
+    "name": "嘉義市",
+    "order": 13,
+    "Code": "10020"
+  },
+  "tainan": {
+    "name": "臺南市",
+    "order": 14,
+    "Code": "67000"
+  },
+  "kaohsiung": {
+    "name": "高雄市",
+    "order": 15,
+    "Code": "64000"
+  },
+  "pingtung": {
+    "name": "屏東縣",
+    "order": 16,
+    "Code": "10013"
+  },
+  "yilan": {
+    "name": "宜蘭縣",
+    "order": 17,
+    "Code": "10002"
+  },
+  "hualien": {
+    "name": "花蓮縣",
+    "order": 18,
+    "Code": "10015"
+  },
+  "taitung": {
+    "name": "臺東縣",
+    "order": 19,
+    "Code": "10014"
+  },
+  "penghu": {
+    "name": "澎湖縣",
+    "order": 20,
+    "Code": "10016"
+  },
+  "lienchiang": {
+    "name": "連江縣",
+    "order": 21,
+    "Code": "9007"
+  },
+  "kinmen": {
+    "name": "金門縣",
+    "order": 22,
+    "Code": "9020"
+  },
+  "unknown": {
+    "name": "未知縣市",
+    "order": 23,
+    "Code": "00000"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "north": {
+    "name": "北區營運處-臺北運務段",
+    "order": 1,
+    "Code": "OD001"
+  },
+  "central": {
+    "name": "中區營運處-臺中運務段",
+    "order": 2,
+    "Code": "OD002"
+  },
+  "south": {
+    "name": "南區營運處-高雄運務段",
+    "order": 3,
+    "Code": "OD003"
+  },
+  "east": {
+    "name": "東區營運處-花蓮運務段",
+    "order": 4,
+    "Code": "OD004"
+  }
+}
